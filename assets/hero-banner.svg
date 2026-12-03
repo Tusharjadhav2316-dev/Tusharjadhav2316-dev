@@ -1,0 +1,69 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tushar Jadhav — Full-Stack Developer, Python Backend, Applied AI Engineer">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="glow-right" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 90) rotate(140) scale(420 250)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-left" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 260) rotate(25) scale(340 160)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="16" fill="url(#bg-grad)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glow-right)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glow-left)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="15" stroke="#1E293B" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#accent-grad)"/>
+
+  <!-- Location & Status Pill -->
+  <g transform="translate(56, 48)">
+    <rect width="328" height="28" rx="14" fill="#1E1B4B" stroke="#4F46E5" stroke-width="1"/>
+    <circle cx="18" cy="14" r="4" fill="#38BDF8"/>
+    <text x="30" y="18" fill="#C7D2FE" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.6">B.TECH CSE '27 · PUNE, INDIA</text>
+  </g>
+
+  <!-- Name & Role -->
+  <text x="56" y="124" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.8">Tushar Jadhav</text>
+  <text x="56" y="164" fill="#A5B4FC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="20" font-weight="600">Full-Stack Developer  ·  Python Backend  ·  Applied AI Engineer</text>
+  <text x="56" y="202" fill="#CBD5E1" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="400">Building full-stack web apps, FastAPI &amp; PostgreSQL backends, AI workflows, and computer-vision systems.</text>
+
+  <!-- Core Capability Pills -->
+  <g transform="translate(56, 232)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="146" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="73" y="19" fill="#E2E8F0" text-anchor="middle">Next.js / React</text>
+
+    <rect x="158" y="0" width="156" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="236" y="19" fill="#E2E8F0" text-anchor="middle">Python / FastAPI</text>
+
+    <rect x="326" y="0" width="120" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="386" y="19" fill="#E2E8F0" text-anchor="middle">PostgreSQL</text>
+
+    <rect x="458" y="0" width="138" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="527" y="19" fill="#E2E8F0" text-anchor="middle">CrewAI / RAG</text>
+
+    <rect x="608" y="0" width="102" height="30" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="659" y="19" fill="#E2E8F0" text-anchor="middle">OpenCV</text>
+  </g>
+
+  <!-- Right-side Subtle Achievement Badge -->
+  <g transform="translate(888, 56)">
+    <rect width="256" height="84" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+    <text x="20" y="30" fill="#FDE68A" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8">3RD PLACE · TEAM AIVENGERS</text>
+    <text x="20" y="54" fill="#F8FAFC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="700">TE Connectivity AI Cup 2026</text>
+    <text x="20" y="72" fill="#94A3B8" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12">Industrial CV Inspection System</text>
+  </g>
+</svg>
